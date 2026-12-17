@@ -1,0 +1,97 @@
+{
+  "intro": "The platforms, tools and languages I work with across infrastructure, networking, security and software development.",
+  "groups": [
+    {
+      "title": "Linux & Windows Administration",
+      "items": [
+        { "title": "RHEL 8/9" },
+        { "title": "CentOS Stream 10" },
+        { "title": "Ubuntu 24.04 LTS" },
+        { "title": "Debian" },
+        { "title": "Windows systems" },
+        { "title": "LVM" },
+        { "title": "RAID" },
+        { "title": "Cron" },
+        { "title": "Rsync" },
+        { "title": "Patch management" },
+        { "title": "User & access administration" },
+        { "title": "Troubleshooting" }
+      ]
+    },
+    {
+      "title": "Virtualization & Monitoring",
+      "items": [
+        { "title": "VMware ESXi" },
+        { "title": "vCenter" },
+        { "title": "VM provisioning" },
+        { "title": "Snapshots" },
+        { "title": "High Availability (HA)" },
+        { "title": "Capacity planning" },
+        { "title": "Infrastructure monitoring" },
+        { "title": "Root-cause analysis" },
+        { "title": "Ansible" },
+        { "title": "Prometheus" },
+        { "title": "AWS (EC2, S3, RDS, IAM, CloudWatch, CloudTrail)" }
+      ]
+    },
+    {
+      "title": "Networking & Security",
+      "items": [
+        { "title": "HPE switches" },
+        { "title": "FortiGate firewalls" },
+        { "title": "VLANs" },
+        { "title": "TCP/IP" },
+        { "title": "DNS" },
+        { "title": "DHCP" },
+        { "title": "NTP" },
+        { "title": "Firewall policies" },
+        { "title": "SSH & system hardening" },
+        { "title": "firewalld" },
+        { "title": "RBAC" },
+        { "title": "Patch compliance" },
+        { "title": "Log analysis" },
+        { "title": "Wireshark" },
+        { "title": "Vulnerability assessment" }
+      ]
+    },
+    {
+      "title": "Software Development",
+      "items": [
+        { "title": "Python", "icon": "images/skills/python.webp" },
+        { "title": "PHP", "icon": "images/skills/php.webp" },
+        { "title": "Laravel", "icon": "images/skills/laravel.webp" },
+        { "title": "Angular" },
+        { "title": "C", "icon": "images/skills/c.webp" },
+        { "title": "SQL" },
+        { "title": "REST APIs", "icon": "images/skills/rest-api.webp" },
+        { "title": "Django", "icon": "images/skills/django.webp" },
+        { "title": "Git", "icon": "images/skills/git.webp" },
+        { "title": "Postman", "icon": "images/skills/postman.webp" }
+      ]
+    },
+    {
+      "title": "Infrastructure Services",
+      "items": [
+        { "title": "FTP/SFTP" },
+        { "title": "NAS storage" },
+        { "title": "Apache" },
+        { "title": "Nginx" },
+        { "title": "SSL/TLS" },
+        { "title": "Email & file-sharing services" },
+        { "title": "Google Workspace administration" },
+        { "title": "Jira" }
+      ]
+    },
+    {
+      "title": "Databases",
+      "items": [
+        { "title": "MySQL", "icon": "images/skills/mysql.webp" },
+        { "title": "PostgreSQL", "icon": "images/skills/postgresql.webp" },
+        { "title": "MongoDB", "icon": "images/skills/mongo-db.webp" },
+        { "title": "Backup & recovery" },
+        { "title": "Master-slave replication" },
+        { "title": "Performance monitoring" }
+      ]
+    }
+  ]
+}

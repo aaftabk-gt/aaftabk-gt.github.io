@@ -1,0 +1,119 @@
+[
+  {
+    "title": "AMU Intranet Portal",
+    "category": "Aligarh Muslim University",
+    "summary": "Led development of a self-service portal serving 45,000+ students and staff for Wi-Fi registration, email account provisioning and course enrolment.",
+    "metric": { "value": "45,000+", "label": "students & staff" },
+    "highlights": ["Role-based access control (RBAC)"],
+    "tags": ["RBAC", "Web portal"],
+    "links": [],
+    "featured": true
+  },
+  {
+    "title": "Linux Server Hardening",
+    "category": "Aligarh Muslim University",
+    "summary": "Hardened production servers hosting university web services.",
+    "highlights": [
+      "Secured SSH with key-based authentication and root login disabled",
+      "Configured firewalld/UFW rules and enforced SELinux/AppArmor",
+      "Disabled unused services, with regular patching and audit logging"
+    ],
+    "tags": ["RHEL", "Ubuntu", "CentOS", "Security"],
+    "links": [],
+    "featured": true
+  },
+  {
+    "title": "Network & Firewall Setup",
+    "category": "FMCO",
+    "summary": "Designed and configured VLAN segmentation on HPE switches and FortiGate firewall policies with site-to-site/remote-access VPN, securing network access for remote users.",
+    "highlights": [],
+    "tags": ["HPE", "FortiGate", "VLANs", "VPN", "Security"],
+    "links": [],
+    "featured": true
+  },
+  {
+    "title": "CAFM Implementation",
+    "category": "FMCO",
+    "ongoing": true,
+    "summary": "Implementing the Computer-Aided Facility Management system for the facility, including setup and configuration, user and role administration, and end-user support and adoption.",
+    "highlights": [],
+    "tags": ["CAFM", "User administration"],
+    "links": []
+  },
+  {
+    "title": "Internal Web Applications",
+    "category": "FMCO",
+    "summary": "Built and self-hosted internal tools for staff.",
+    "highlights": [
+      "Digital Handbook: one searchable place for procedures and company information",
+      "Feedback/Survey platform that collects staff and user feedback to support service improvement"
+    ],
+    "tags": ["Web portal", "Self-hosted"],
+    "links": []
+  },
+  {
+    "title": "Linux System Health Monitoring",
+    "category": "Aligarh Muslim University",
+    "summary": "A Python tool that automatically emails HTML reports on CPU, memory, disk, network, firewall status and failed login attempts, enabling early detection of server and security issues.",
+    "highlights": [],
+    "tags": ["Python", "Linux", "Security"],
+    "links": []
+  },
+  {
+    "title": "Careers Portal",
+    "category": "Aligarh Muslim University",
+    "summary": "Co-developed the university recruitment platform in a two-member team.",
+    "highlights": [],
+    "tags": ["Angular", "Laravel", "REST APIs"],
+    "links": []
+  },
+  {
+    "title": "CDOE Platform & Official Website",
+    "category": "Aligarh Muslim University",
+    "summary": "Contributed Angular components, Laravel modules, admin panel features, bug fixes and Linux-based deployments.",
+    "highlights": [],
+    "tags": ["Angular", "Laravel", "Linux"],
+    "links": []
+  },
+  {
+    "title": "Samarth ERP",
+    "category": "Aligarh Muslim University",
+    "summary": "Customized ERP modules to institutional requirements and supported the rollout and end-user adoption.",
+    "highlights": [],
+    "tags": ["ERP"],
+    "links": []
+  },
+  {
+    "title": "Bulk Email Automation",
+    "category": "Aligarh Muslim University",
+    "summary": "A Python tool that sends personalized bulk emails with attachments from CSV data, automating mass communication for university departments.",
+    "highlights": [],
+    "tags": ["Python", "Automation"],
+    "links": []
+  },
+  {
+    "title": "File Tracking System",
+    "category": "Aligarh Muslim University",
+    "summary": "Developed and maintained document tracking features for administrative workflows.",
+    "highlights": [],
+    "tags": ["Web portal"],
+    "links": []
+  },
+  {
+    "title": "Network Scanner",
+    "category": "Personal",
+    "summary": "A Python TCP/UDP port scanner that identifies open services, MAC addresses and operating systems on network hosts, supporting network inventory and security assessment.",
+    "highlights": [],
+    "tags": ["Python", "Networking", "Security"],
+    "links": []
+  },
+  {
+    "title": "Cybersecurity Home Lab",
+    "category": "Personal",
+    "ongoing": true,
+    "summary": "Practising penetration testing, vulnerability assessment, Linux security and system hardening in an isolated lab environment.",
+    "highlights": [],
+    "tags": ["Linux", "Security"],
+    "links": []
+  }
+]

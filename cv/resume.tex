@@ -1,0 +1,271 @@
+\documentclass[a4paper,10pt]{article}
+
+% Dependencies
+% NOTE: Some packages (lastpage, hyperref) require second build!
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{bookmark}
+\usepackage{lastpage}
+\usepackage{graphicx}
+
+% Serif
+% \usepackage{CormorantGaramond}
+\usepackage{charter}
+
+% Colors
+\usepackage{xcolor}
+\definecolor{accentTitle}{HTML}{8F0D0D}
+\definecolor{accentText}{HTML}{450808}
+\definecolor{accentLine}{HTML}{E7D192}
+
+% Misc. Options
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+
+% Adjust Margins
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.4in}
+
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\footskip}{3.7pt}
+\raggedbottom
+\raggedright
+
+% ATS Readability
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+%-----------------%
+% Custom Commands %
+%-----------------%
+
+% Centered title along with subtitle between HR
+\newcommand{\documentTitle}[2]{
+  \begin{center}
+    {\Huge\color{accentTitle} #1}
+    \vspace{10pt}
+    {\color{accentLine} \hrule}
+    \vspace{2pt}
+    \footnotesize{#2}
+    \vspace{2pt}
+    {\color{accentLine} \hrule}
+  \end{center}
+}
+
+% Create a footer with correct padding
+\newcommand{\documentFooter}[1]{
+  \setlength{\footskip}{10.25pt}
+  \fancyfoot[C]{\footnotesize #1}
+}
+
+% Simple wrapper to set up page numbering
+\newcommand{\numberedPages}{
+  \documentFooter{\thepage/\pageref{LastPage}}
+}
+
+% Section heading with horizontal rule
+\titleformat{\section}{
+  \vspace{-5pt}
+  \color{accentText}
+  \raggedright\large\bfseries
+}{}{0em}{}[\color{accentLine}\titlerule]
+
+% Section heading with separator and content on same line
+\newcommand{\tinysection}[1]{
+  \phantomsection
+  \addcontentsline{toc}{section}{#1}
+  {\large{\bfseries\color{accentText}#1} {\color{accentLine} |}}
+}
+
+% Indented line with arguments left/right aligned in document
+\newcommand{\heading}[2]{
+  \hspace{10pt}#1\hfill#2\\
+}
+\newcommand{\headingBf}[2]{
+  \heading{\textbf{\color{accentTitle}#1}}{\textbf{\color{accentTitle}#2}}
+}
+\newcommand{\headingIt}[2]{
+  \heading{\textit{#1}}{\textit{#2}}
+}
+
+% Template for itemized lists
+\newenvironment{resume_list}{
+  \vspace{-7pt}
+  \begin{itemize}[itemsep=-2px, parsep=1pt, leftmargin=30pt]
+}{
+  \end{itemize}
+}
+
+% Formats an item to use as an itemized title
+\newcommand{\itemTitle}[1]{
+  \item[] \underline{#1}\vspace{4pt}
+}
+
+% Bullets used in itemized lists
+\renewcommand\labelitemi{--}
+
+%===================%
+% Khan Aaftab Resume %
+%===================%
+
+\begin{document}
+
+  %---------%
+  % Heading %
+  %---------%
+  \documentTitle{Aaftab Ahmad Khan}
+  {
+  {\small\textbf{Systems Engineer ~\textbar~ Linux System Administrator ~\textbar~ Full-Stack Software Engineer}} \\[3pt]
+    \href{tel:+966530132081}{ \raisebox{0.1\height} \faPhone\ \textbf{+966530132081}} ~\textbar~
+    \href{mailto:aaftab231@gmail.com}{ \raisebox{0.1\height} \faEnvelope\ \textbf{Aaftab231@gmail.com}} ~\textbar~
+    \href{https://www.linkedin.com/in/aaftabk-gt}{ \raisebox{0.1\height} \faLinkedin\ \textbf{LinkedIn: AaftabK}} ~\textbar~
+    \href{https://github.com/aaftabk-gt}{ \raisebox{0.1\height} \faGithub\ \textbf{GitHub: AaftabK}} ~\textbar~
+    \faMapMarker*\ Umluj, Tabuk Province, Saudi Arabia \\
+    \href{https://aaftabk-gt.github.io/}{ \raisebox{0.1\height} \faGlobe\ \textbf{Portfolio: aaftabk-gt.github.io}} ~\textbar~
+    \faPassport\ Iqama: Valid ~\textbar~ Nationality: Indian
+  }
+
+  %---------%
+  % Summary %
+  %---------%
+\tinysection{Summary}
+Systems Engineer and Software Engineer with 7+ years of experience across Saudi Arabia and India. Skilled in HPE switches, FortiGate firewalls, Linux server administration (RHEL, Ubuntu, CentOS) and VMware environments of 500+ VMs. Also builds web applications with Angular, Laravel and Python, including a university portal serving 45,000+ users. Strengthens security through system hardening, patch compliance and access control, backed by CEH-syllabus training.
+
+%--------%
+  % Skills %
+  %--------%
+  \section{Technical Skills}
+  \headingBf{Linux \& Windows Administration} {} 
+    \headingIt{RHEL 8/9, CentOS Stream 10, Ubuntu 24.04 LTS, Debian, Windows systems; LVM, RAID, Cron, Rsync, patch management, user and access administration, troubleshooting}{}
+  \vspace{1pt}
+  \headingBf{Virtualization \& Monitoring}{} 
+  \headingIt{VMware ESXi, vCenter, VM provisioning, snapshots, High Availability (HA), capacity planning, infrastructure monitoring, root-cause analysis, Ansible, Prometheus, AWS (EC2, S3, RDS, IAM, CloudWatch, CloudTrail)}{}
+  \vspace{1pt}
+  \headingBf{Software Development}{} 
+  \headingIt{Python, PHP (Laravel), Angular, C, SQL, REST APIs, Django, Git, Postman}{}
+  \vspace{1pt}
+  \headingBf{Infrastructure Services}{}
+  \headingIt{FTP/SFTP, NAS storage, Apache, Nginx, SSL/TLS, email and file-sharing services, Google Workspace administration, Jira}{}
+  \vspace{1pt}
+  \headingBf{Networking \& Security} {} 
+\headingIt{HPE switches, FortiGate firewalls, VLANs, TCP/IP, DNS, DHCP, NTP, firewall policies, SSH and system hardening, firewalld, RBAC, patch compliance, log analysis, Wireshark, vulnerability assessment}{}
+  \vspace{1pt}
+  \headingBf{Databases}{}
+  \headingIt{MySQL, PostgreSQL, MongoDB, backup and recovery, master-slave replication, performance monitoring}{}
+
+ 
+  %-----------%
+  % Certifications %
+  %-----------%
+  \section{Courses \& Certifications}
+  % \headingBf{}{} 
+  \begin{multicols}{2}
+    \begin{itemize}[itemsep=-2px, parsep=1pt, leftmargin=40pt]
+    \item[\textbf{}] Ethical Hacking (CEH syllabus) – Udemy
+    \item[\textbf{}] AWS Security Specialty (Exam Prep) – Udemy
+    \item[\textbf{}] CCNA Training
+    \item[\textbf{}] Linux Administration
+    \item[\textbf{}] MySQL Database Administration
+    \item[\textbf{}] VMware vSphere ESXi \& vCenter Administration
+    \end{itemize}
+  \end{multicols}
+  
+  %------------%
+  % Experience %
+  %------------%
+  \section{Experience}
+  \headingBf{Facility Management Company (FMCO)}{July 2026 - Present}
+  \headingIt{\textbf{IT Engineer (Infrastructure \& Systems Support)}}{Umluj, Tabuk, Saudi Arabia}
+  \begin{resume_list}    \item Implementing the company's CAFM (Computer-Aided Facility Management) system, covering system setup and configuration, user and role administration, end-user support and adoption across the facility.
+    \item Configure and maintain HPE switches and FortiGate firewalls, managing VLANs, firewall policies, NAT and site-to-site/remote-access VPN to keep the facility network secure and stable.
+    \item Manage network services (DNS, DHCP, NTP) and troubleshoot connectivity issues to their root cause, reducing repeat downtime across the site.
+    \item Administer Windows systems, user accounts and access permissions, and provide hands-on hardware, software and network support.
+    \end{resume_list}
+  
+  \headingBf{Anunta Technology Management Services Limited}{November 2025 - June 2026}
+  \headingIt{\textbf{Engineer - Tech Ops (Virtualization \& Infrastructure Operations)}}{Mumbai, Maharashtra}
+  \begin{resume_list}
+    \item Administered enterprise VMware ESXi/vCenter and Citrix XenServer environments, handling VM provisioning, configuration, snapshots, High Availability (HA), and capacity planning.
+    \item Planned and executed OS and application patch cycles across Linux and Windows servers, with rollback validation and compliance tracking to keep systems secure and up to date. 
+    \item Led proactive infrastructure monitoring, troubleshooting, and root-cause analysis across 500+ virtual machines, reducing repeat incidents and improving performance and availability.
+    \end{resume_list}
+  
+  \headingBf{Aligarh Muslim University}{May 2021 - November 2025}
+  \headingIt{\textbf{Programmer (Linux System Administration \& Full-Stack Development)}}{Aligarh, Uttar Pradesh}
+  \begin{resume_list}
+    \item Deployed RHEL/Ubuntu servers from scratch, configuring Apache/Nginx web servers, firewalls, and SSL/TLS certificates (including renewals) to deliver secure and reliable departmental and public web services.
+    \item Administered VMware ESXi and vCenter environments, handling VM provisioning, resource allocation, and snapshots to keep university services reliable.
+    \item Installed and administered MySQL, PostgreSQL, and MongoDB databases, implementing MySQL Master-Slave replication and tested backup and recovery procedures to ensure data redundancy and availability.
+    \item Configured and managed FTP, NTP, and NAS services for centralized file storage, time synchronization, and secure data transfer across Linux server environments.
+    \item Maintained and enhanced the AMU website, Career Portal, and intranet portals, resolving bugs and performance issues to improve system stability and application responsiveness.
+    \item Customized the Samarth ERP system to meet institutional requirements, and managed the Wi-Fi and email registration portals for students.
+    \item Administered Google Workspace for the university, managing the creation, configuration, and lifecycle of email accounts for students, faculty, and staff.
+  \end{resume_list}
+
+  \headingBf{Sai Enterprises (Contractor for Reliance Jio Infocomm Limited)}{August 2017 - June 2019}
+  \headingIt{\textbf{IT Technical Assistant}}{Aligarh, India}
+  \begin{resume_list}
+    \item Provided Tier 1/2 technical support for 170+ users, installing, configuring, and maintaining Windows systems, and troubleshooting hardware, software, and network issues to minimize downtime.
+    \item Deployed and supported OpenProject Community Edition on CentOS 7 with Apache, database services, and firewall configuration, enabling organisation-wide project tracking.
+    \end{resume_list}
+
+    %----------------------------%
+    % Projects %
+    %----------------------------%
+    \section{Key Projects \& Achievements}
+    \headingBf{Projects}{CentOS Stream, Laravel, Angular, MySQL, HPE, FortiGate}
+        \begin{resume_list}   \item CAFM Implementation (ongoing): Implementing the Computer-Aided Facility Management system for the facility, including setup and configuration, user and role administration, and end-user support and adoption.
+        \item Internal Web Applications: Built and self-hosted a Digital Handbook, giving staff one searchable place for procedures and company information, and a Feedback/Survey platform that collects staff and user feedback to support service improvement.
+        \item Network \& Firewall Setup: Designed and configured VLAN segmentation on HPE switches and FortiGate firewall policies with site-to-site/remote-access VPN, securing network access for remote users.
+        \end{resume_list}
+        \vspace{1pt}
+    \headingBf{AMU Projects}{RHEL, Ubuntu, CentOS, Python, Angular, Laravel, REST APIs, MySQL, MongoDB}
+        \begin{resume_list}
+        \item Linux Server Hardening (RHEL, Ubuntu, CentOS): Hardened production servers hosting university web services by securing SSH (key-based authentication, root login disabled), configuring firewalld/UFW rules, enforcing SELinux/AppArmor, disabling unused services, and maintaining regular patching and audit logging.
+        \item Linux System Health Monitoring: Built a Python tool that automatically emails HTML reports on CPU, memory, disk, network, firewall status, and failed login attempts, enabling early detection of server and security issues.
+        \item Intranet Portal: Led development of a self-service portal serving 45,000+ students and staff for Wi-Fi registration, email account provisioning, and course enrolment, with role-based access control (RBAC).
+        \item Bulk Email Automation: Built a Python tool that sends personalized bulk emails with attachments from CSV data, automating mass communication for university departments.
+        \item Samarth ERP: Customized ERP modules to institutional requirements and supported the rollout and end-user adoption.
+        \item Careers Portal: Co-developed the university recruitment platform in a two-member team using Angular and Laravel REST APIs.
+        \item File Tracking System: Developed and maintained document tracking features for administrative workflows.
+        \item CDOE Platform and Official Website: Contributed Angular components, Laravel modules, admin panel features, bug fixes, and Linux-based deployments.
+        \end{resume_list}
+        \vspace{1pt}
+    \headingBf{Personal Technical Projects}{Python, Linux, Networking, Security}
+        \begin{resume_list}
+        \item Network Scanner (Python): Built a TCP/UDP port scanner that identifies open services, MAC addresses, and operating systems on network hosts, supporting network inventory and security assessment.
+        \item Cybersecurity Home Lab (ongoing): Practice penetration testing, vulnerability assessment, Linux security, and system hardening in an isolated lab environment.
+        \end{resume_list}
+
+  %-----------%
+  % Education %
+  %-----------%
+  \section{Education}
+  \headingBf{Mansarovar Global University}{Bhopal, India} 
+  \headingIt{Master of Computer Applications, MCA}{August 2019 - June 2021}
+  % \headingIt{Courses: Software Engineering, Operating Systems, Cloud Computing, Artificial Intelligence, Networking \& Security, Databases}{}
+  \vspace{5pt}
+  \headingBf{Dr Bhimrao Ambedkar University}{Agra, India} 
+  \headingIt{Bachelor of Computer Applications, BCA}{August 2014 - June 2017}
+  % \headingIt{Courses: C, C++, Data Structures, Algorithms, Software Engineering, Computer Networking \& Security, DBMS}{}
+  \vspace{5pt}
+  \headingBf{Maharashtra State Board of Secondary \& Higher Secondary Education}{Mumbai, India}
+  \headingIt{Higher Secondary Certificate: HSC (Science)}{April 2014}
+  % \headingIt{Courses: Physics, Chemistry, Biology, Mathematics \& Statistics, Information \& Technology}{}
+
+
+\end{document}

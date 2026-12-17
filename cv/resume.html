@@ -1,0 +1,349 @@
+<!doctype html>
+<!--
+  Print version of cv/resume.tex (same content, layout and colours), used to build the
+  downloadable PDF without a LaTeX install. Run `npm run cv` after editing.
+  Keep this file and resume.tex in step.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Aaftab Ahmad Khan – CV</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 0.38in 0.4in 0.35in;
+      }
+      :root {
+        --title: #8f0d0d;
+        --text: #450808;
+        --line: #e7d192;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        font-family: Charter, 'Bitstream Charter', 'Sitka Text', Georgia, serif;
+        font-size: 10pt;
+        line-height: 1.13;
+        color: #000;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      body {
+        margin: 0;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      /* \documentTitle */
+      .title {
+        text-align: center;
+      }
+      .title h1 {
+        margin: 0 0 9pt;
+        font-size: 24.9pt;
+        font-weight: normal;
+        color: var(--title);
+        line-height: 1;
+      }
+      .rule {
+        height: 0.4pt;
+        background: var(--line);
+      }
+      .title .meta {
+        padding: 3pt 0;
+        font-size: 8pt;
+        line-height: 1.45;
+      }
+      .title .roles {
+        font-size: 9pt;
+        font-weight: bold;
+        margin-bottom: 2pt;
+      }
+      .title .sep {
+        margin: 0 3pt;
+      }
+      .ico {
+        width: 8pt;
+        height: 8pt;
+        vertical-align: -0.5pt;
+        margin-right: 2pt;
+        fill: currentColor;
+      }
+
+      /* \tinysection */
+      .summary {
+        margin-top: 9pt;
+      }
+      .tiny {
+        font-size: 12pt;
+        font-weight: bold;
+        color: var(--text);
+      }
+      .tiny .bar {
+        color: var(--line);
+        font-weight: normal;
+      }
+
+      /* \section */
+      h2 {
+        margin: 7pt 0 3pt;
+        font-size: 12pt;
+        color: var(--text);
+        border-bottom: 0.4pt solid var(--line);
+        padding-bottom: 1pt;
+        break-after: avoid;
+      }
+
+      /* \heading, \headingBf, \headingIt */
+      .h {
+        display: flex;
+        justify-content: space-between;
+        gap: 12pt;
+        padding-left: 10pt;
+        break-after: avoid;
+      }
+      .bf {
+        font-weight: bold;
+        color: var(--title);
+      }
+      .it {
+        font-style: italic;
+      }
+      .it b {
+        font-style: italic;
+      }
+      .gap {
+        height: 1pt;
+      }
+      .gap5 {
+        height: 5pt;
+      }
+
+      /* resume_list */
+      ul.list {
+        margin: 1pt 0 3pt;
+        padding-left: 20pt;
+        list-style: none;
+      }
+      /* The dash is inline (not positioned) so it stays in reading order for ATS parsers. */
+      ul.list li {
+        padding-left: 10pt;
+        text-indent: -10pt;
+        margin: 0 0 0.5pt;
+        break-inside: avoid;
+      }
+      ul.list li::before {
+        content: '–';
+        display: inline-block;
+        width: 10pt;
+        text-indent: 0;
+      }
+
+      /* courses: two columns, no bullets */
+      ul.cols {
+        columns: 2;
+        margin: 2pt 0 0;
+        padding-left: 40pt;
+        list-style: none;
+      }
+      ul.cols li {
+        margin-bottom: 1pt;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="title">
+      <h1>Aaftab Ahmad Khan</h1>
+      <div class="rule"></div>
+      <div class="meta">
+        <div class="roles">
+          Systems Engineer <span class="sep">|</span> Linux System Administrator <span class="sep">|</span> Full-Stack
+          Software Engineer
+        </div>
+        <a href="tel:+966530132081"
+          ><svg class="ico" viewBox="0 0 512 512"><path d="M497 361l-112-48a24 24 0 0 0-28 7l-50 61A371 371 0 0 1 130 204l61-50a24 24 0 0 0 7-28L150 14a24 24 0 0 0-28-14L18 24A24 24 0 0 0 0 48c0 257 208 464 464 464a24 24 0 0 0 24-19l24-104a24 24 0 0 0-15-28z"/></svg
+          ><b>+966530132081</b></a
+        ><span class="sep">|</span
+        ><a href="mailto:aaftab231@gmail.com"
+          ><svg class="ico" viewBox="0 0 512 512"><path d="M502 191c4-3 10 0 10 5v204c0 27-21 48-48 48H48c-27 0-48-21-48-48V196c0-5 6-8 10-5 22 17 52 39 154 113 21 15 57 48 92 48 36 0 72-33 92-48 102-74 132-96 154-113zM256 320c23 0 57-29 73-41 133-96 143-104 174-128 6-5 9-12 9-19v-20c0-27-21-48-48-48H48C21 64 0 85 0 112v20c0 7 3 14 9 19 31 24 41 32 174 128 16 12 50 41 73 41z"/></svg
+          ><b>Aaftab231@gmail.com</b></a
+        ><span class="sep">|</span
+        ><a href="https://www.linkedin.com/in/aaftabk-gt"
+          ><svg class="ico" viewBox="0 0 448 512"><path d="M100 448H7V149h93zM54 108C24 108 0 83 0 53a54 54 0 0 1 107 0c0 30-24 55-53 55zm394 340h-93V302c0-35-1-79-48-79-48 0-56 37-56 77v148h-93V149h89v41h1c13-24 43-48 88-48 94 0 112 62 112 142v164z"/></svg
+          ><b>LinkedIn: AaftabK</b></a
+        ><span class="sep">|</span
+        ><a href="https://github.com/aaftabk-gt"
+          ><svg class="ico" viewBox="0 0 496 512"><path d="M165 397c0 2-2 4-6 4-3 0-6-2-6-4s3-4 6-4 6 2 6 4zm-31-5c-1 2 1 5 4 5 3 1 6 0 7-2s-1-5-4-6c-3 0-6 1-7 3zm44-2c-3 1-5 3-5 5 1 2 4 3 7 3 3-1 5-3 5-5-1-2-4-3-7-3zM244 8C106 8 0 113 0 252c0 111 70 206 170 239 13 2 17-6 17-12v-62s-70 15-85-30c0 0-11-29-28-36 0 0-23-16 2-16 0 0 25 2 39 26 22 39 59 28 73 21 2-16 9-27 16-34-56-6-112-14-112-110 0-28 8-41 24-59-3-7-11-33 2-67 21-7 69 27 69 27a237 237 0 0 1 126 0s48-34 69-27c14 34 5 60 3 67 16 18 26 31 26 59 0 96-59 104-115 110 9 8 17 23 17 46v87c0 6 4 14 17 12 101-33 169-128 169-239C496 113 383 8 244 8z"/></svg
+          ><b>GitHub: AaftabK</b></a
+        ><span class="sep">|</span
+        ><svg class="ico" viewBox="0 0 384 512"><path d="M172 501C27 291 0 269 0 192a192 192 0 0 1 384 0c0 77-27 99-172 309a24 24 0 0 1-40 0z"/></svg
+        >Umluj, Tabuk Province, Saudi Arabia<br />
+        <a href="https://aaftabk-gt.github.io/"
+          ><svg class="ico" viewBox="0 0 24 24" style="fill: none; stroke: currentColor; stroke-width: 2.4"><circle cx="12" cy="12" r="10" /><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" /></svg
+          ><b>Portfolio: aaftabk-gt.github.io</b></a
+        ><span class="sep">|</span
+        ><svg class="ico" viewBox="0 0 448 512"><path d="M129 208h40c2-32 8-61 18-80-29 16-52 45-58 80zm0 32c6 35 29 64 58 80-10-19-16-48-18-80zm95 87c8-8 21-36 24-87h-48c3 51 16 79 24 87zm-24-119h48c-3-51-16-79-24-87-8 8-21 36-24 87zm61 112c29-16 52-45 58-80h-40c-2 32-8 61-18 80zM416 0H64C29 0 0 29 0 64v384c0 35 29 64 64 64h352c18 0 32-14 32-32V32c0-18-14-32-32-32zm-80 416H112c-9 0-16-7-16-16s7-16 16-16h224c9 0 16 7 16 16s-7 16-16 16zm-112-64a128 128 0 1 1 0-256 128 128 0 0 1 0 256zm37-224c10 19 16 48 18 80h40c-6-35-29-64-58-80z"/></svg
+        >Iqama: Valid <span class="sep">|</span> Nationality: Indian
+      </div>
+      <div class="rule"></div>
+    </header>
+
+    <p class="summary">
+      <span class="tiny">Summary <span class="bar">|</span></span>
+      Systems Engineer and Software Engineer with 7+ years of experience across Saudi Arabia and India. Skilled in HPE
+      switches, FortiGate firewalls, Linux server administration (RHEL, Ubuntu, CentOS) and VMware environments of 500+
+      VMs. Also builds web applications with Angular, Laravel and Python, including a university portal serving 45,000+
+      users. Strengthens security through system hardening, patch compliance and access control, backed by CEH-syllabus
+      training.
+    </p>
+
+    <h2>Technical Skills</h2>
+    <div class="h bf"><span>Linux &amp; Windows Administration</span></div>
+    <div class="h it">
+      <span>RHEL 8/9, CentOS Stream 10, Ubuntu 24.04 LTS, Debian, Windows systems; LVM, RAID, Cron, Rsync, patch
+        management, user and access administration, troubleshooting</span>
+    </div>
+    <div class="gap"></div>
+    <div class="h bf"><span>Virtualization &amp; Monitoring</span></div>
+    <div class="h it">
+      <span>VMware ESXi, vCenter, VM provisioning, snapshots, High Availability (HA), capacity planning, infrastructure
+        monitoring, root-cause analysis, Ansible, Prometheus, AWS (EC2, S3, RDS, IAM, CloudWatch, CloudTrail)</span>
+    </div>
+    <div class="gap"></div>
+    <div class="h bf"><span>Software Development</span></div>
+    <div class="h it"><span>Python, PHP (Laravel), Angular, C, SQL, REST APIs, Django, Git, Postman</span></div>
+    <div class="gap"></div>
+    <div class="h bf"><span>Infrastructure Services</span></div>
+    <div class="h it">
+      <span>FTP/SFTP, NAS storage, Apache, Nginx, SSL/TLS, email and file-sharing services, Google Workspace
+        administration, Jira</span>
+    </div>
+    <div class="gap"></div>
+    <div class="h bf"><span>Networking &amp; Security</span></div>
+    <div class="h it">
+      <span>HPE switches, FortiGate firewalls, VLANs, TCP/IP, DNS, DHCP, NTP, firewall policies, SSH and system hardening,
+        firewalld, RBAC, patch compliance, log analysis, Wireshark, vulnerability assessment</span>
+    </div>
+    <div class="gap"></div>
+    <div class="h bf"><span>Databases</span></div>
+    <div class="h it">
+      <span>MySQL, PostgreSQL, MongoDB, backup and recovery, master-slave replication, performance monitoring</span>
+    </div>
+
+    <h2>Courses &amp; Certifications</h2>
+    <ul class="cols">
+      <li>Ethical Hacking (CEH syllabus) – Udemy</li>
+      <li>AWS Security Specialty (Exam Prep) – Udemy</li>
+      <li>CCNA Training</li>
+      <li>Linux Administration</li>
+      <li>MySQL Database Administration</li>
+      <li>VMware vSphere ESXi &amp; vCenter Administration</li>
+    </ul>
+
+    <h2>Experience</h2>
+    <div class="h bf"><span>Facility Management Company (FMCO)</span><span>July 2026 - Present</span></div>
+    <div class="h it"><b>IT Engineer (Infrastructure &amp; Systems Support)</b><span>Umluj, Tabuk, Saudi Arabia</span></div>
+    <ul class="list">
+      <li>Implementing the company's CAFM (Computer-Aided Facility Management) system, covering system setup and
+        configuration, user and role administration, end-user support and adoption across the facility.</li>
+      <li>Configure and maintain HPE switches and FortiGate firewalls, managing VLANs, firewall policies, NAT and
+        site-to-site/remote-access VPN to keep the facility network secure and stable.</li>
+      <li>Manage network services (DNS, DHCP, NTP) and troubleshoot connectivity issues to their root cause, reducing
+        repeat downtime across the site.</li>
+      <li>Administer Windows systems, user accounts and access permissions, and provide hands-on hardware, software and
+        network support.</li>
+    </ul>
+
+    <div class="h bf"><span>Anunta Technology Management Services Limited</span><span>November 2025 - June 2026</span></div>
+    <div class="h it"><b>Engineer - Tech Ops (Virtualization &amp; Infrastructure Operations)</b><span>Mumbai, Maharashtra</span></div>
+    <ul class="list">
+      <li>Administered enterprise VMware ESXi/vCenter and Citrix XenServer environments, handling VM provisioning,
+        configuration, snapshots, High Availability (HA), and capacity planning.</li>
+      <li>Planned and executed OS and application patch cycles across Linux and Windows servers, with rollback validation
+        and compliance tracking to keep systems secure and up to date.</li>
+      <li>Led proactive infrastructure monitoring, troubleshooting, and root-cause analysis across 500+ virtual machines,
+        reducing repeat incidents and improving performance and availability.</li>
+    </ul>
+
+    <div class="h bf"><span>Aligarh Muslim University</span><span>May 2021 - November 2025</span></div>
+    <div class="h it"><b>Programmer (Linux System Administration &amp; Full-Stack Development)</b><span>Aligarh, Uttar Pradesh</span></div>
+    <ul class="list">
+      <li>Deployed RHEL/Ubuntu servers from scratch, configuring Apache/Nginx web servers, firewalls, and SSL/TLS
+        certificates (including renewals) to deliver secure and reliable departmental and public web services.</li>
+      <li>Administered VMware ESXi and vCenter environments, handling VM provisioning, resource allocation, and snapshots
+        to keep university services reliable.</li>
+      <li>Installed and administered MySQL, PostgreSQL, and MongoDB databases, implementing MySQL Master-Slave replication
+        and tested backup and recovery procedures to ensure data redundancy and availability.</li>
+      <li>Configured and managed FTP, NTP, and NAS services for centralized file storage, time synchronization, and secure
+        data transfer across Linux server environments.</li>
+      <li>Maintained and enhanced the AMU website, Career Portal, and intranet portals, resolving bugs and performance
+        issues to improve system stability and application responsiveness.</li>
+      <li>Customized the Samarth ERP system to meet institutional requirements, and managed the Wi-Fi and email
+        registration portals for students.</li>
+      <li>Administered Google Workspace for the university, managing the creation, configuration, and lifecycle of email
+        accounts for students, faculty, and staff.</li>
+    </ul>
+
+    <div class="h bf"><span>Sai Enterprises (Contractor for Reliance Jio Infocomm Limited)</span><span>August 2017 - June 2019</span></div>
+    <div class="h it"><b>IT Technical Assistant</b><span>Aligarh, India</span></div>
+    <ul class="list">
+      <li>Provided Tier 1/2 technical support for 170+ users, installing, configuring, and maintaining Windows systems,
+        and troubleshooting hardware, software, and network issues to minimize downtime.</li>
+      <li>Deployed and supported OpenProject Community Edition on CentOS 7 with Apache, database services, and firewall
+        configuration, enabling organisation-wide project tracking.</li>
+    </ul>
+
+    <h2>Key Projects &amp; Achievements</h2>
+    <div class="h bf"><span>Projects</span><span>CentOS Stream, Laravel, Angular, MySQL, HPE, FortiGate</span></div>
+    <ul class="list">
+      <li>CAFM Implementation (ongoing): Implementing the Computer-Aided Facility Management system for the facility,
+        including setup and configuration, user and role administration, and end-user support and adoption.</li>
+      <li>Internal Web Applications: Built and self-hosted a Digital Handbook, giving staff one searchable place for
+        procedures and company information, and a Feedback/Survey platform that collects staff and user feedback to
+        support service improvement.</li>
+      <li>Network &amp; Firewall Setup: Designed and configured VLAN segmentation on HPE switches and FortiGate firewall
+        policies with site-to-site/remote-access VPN, securing network access for remote users.</li>
+    </ul>
+    <div class="gap"></div>
+    <div class="h bf"><span>AMU Projects</span><span>RHEL, Ubuntu, CentOS, Python, Angular, Laravel, REST APIs, MySQL, MongoDB</span></div>
+    <ul class="list">
+      <li>Linux Server Hardening (RHEL, Ubuntu, CentOS): Hardened production servers hosting university web services by
+        securing SSH (key-based authentication, root login disabled), configuring firewalld/UFW rules, enforcing
+        SELinux/AppArmor, disabling unused services, and maintaining regular patching and audit logging.</li>
+      <li>Linux System Health Monitoring: Built a Python tool that automatically emails HTML reports on CPU, memory, disk,
+        network, firewall status, and failed login attempts, enabling early detection of server and security issues.</li>
+      <li>Intranet Portal: Led development of a self-service portal serving 45,000+ students and staff for Wi-Fi
+        registration, email account provisioning, and course enrolment, with role-based access control (RBAC).</li>
+      <li>Bulk Email Automation: Built a Python tool that sends personalized bulk emails with attachments from CSV data,
+        automating mass communication for university departments.</li>
+      <li>Samarth ERP: Customized ERP modules to institutional requirements and supported the rollout and end-user
+        adoption.</li>
+      <li>Careers Portal: Co-developed the university recruitment platform in a two-member team using Angular and Laravel
+        REST APIs.</li>
+      <li>File Tracking System: Developed and maintained document tracking features for administrative workflows.</li>
+      <li>CDOE Platform and Official Website: Contributed Angular components, Laravel modules, admin panel features, bug
+        fixes, and Linux-based deployments.</li>
+    </ul>
+    <div class="gap"></div>
+    <div class="h bf"><span>Personal Technical Projects</span><span>Python, Linux, Networking, Security</span></div>
+    <ul class="list">
+      <li>Network Scanner (Python): Built a TCP/UDP port scanner that identifies open services, MAC addresses, and
+        operating systems on network hosts, supporting network inventory and security assessment.</li>
+      <li>Cybersecurity Home Lab (ongoing): Practice penetration testing, vulnerability assessment, Linux security, and
+        system hardening in an isolated lab environment.</li>
+    </ul>
+
+    <h2>Education</h2>
+    <div class="h bf"><span>Mansarovar Global University</span><span>Bhopal, India</span></div>
+    <div class="h it"><span>Master of Computer Applications, MCA</span><span>August 2019 - June 2021</span></div>
+    <div class="gap5"></div>
+    <div class="h bf"><span>Dr Bhimrao Ambedkar University</span><span>Agra, India</span></div>
+    <div class="h it"><span>Bachelor of Computer Applications, BCA</span><span>August 2014 - June 2017</span></div>
+    <div class="gap5"></div>
+    <div class="h bf"><span>Maharashtra State Board of Secondary &amp; Higher Secondary Education</span><span>Mumbai, India</span></div>
+    <div class="h it"><span>Higher Secondary Certificate: HSC (Science)</span><span>April 2014</span></div>
+  </body>
+</html>

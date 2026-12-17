@@ -1,0 +1,12 @@
+{
+  "name": "Aaftab Ahmad Khan | Portfolio",
+  "short_name": "Aaftab",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0a0c10",
+  "background_color": "#0a0c10",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "images/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}

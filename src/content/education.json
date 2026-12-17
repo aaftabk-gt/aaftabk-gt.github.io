@@ -1,0 +1,22 @@
+[
+  {
+    "degree": "Master of Computer Applications (MCA)",
+    "institution": "Mansarovar Global University",
+    "location": "Bhopal, India",
+    "start": "2019-08",
+    "end": "2021-06"
+  },
+  {
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "Dr Bhimrao Ambedkar University",
+    "location": "Agra, India",
+    "start": "2014-08",
+    "end": "2017-06"
+  },
+  {
+    "degree": "Higher Secondary Certificate (HSC), Science",
+    "institution": "Maharashtra State Board of Secondary & Higher Secondary Education",
+    "location": "Mumbai, India",
+    "end": "2014-04"
+  }
+]

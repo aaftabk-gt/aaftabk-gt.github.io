@@ -1,0 +1,54 @@
+[
+  {
+    "role": "IT Engineer (Infrastructure & Systems Support)",
+    "company": "Facility Management Company (FMCO)",
+    "location": "Umluj, Tabuk, Saudi Arabia",
+    "start": "2026-07",
+    "end": null,
+    "points": [
+      "Implementing the company's CAFM (Computer-Aided Facility Management) system, covering system setup and configuration, user and role administration, end-user support and adoption across the facility.",
+      "Configure and maintain HPE switches and FortiGate firewalls, managing VLANs, firewall policies, NAT and site-to-site/remote-access VPN to keep the facility network secure and stable.",
+      "Manage network services (DNS, DHCP, NTP) and troubleshoot connectivity issues to their root cause, reducing repeat downtime across the site.",
+      "Administer Windows systems, user accounts and access permissions, and provide hands-on hardware, software and network support."
+    ]
+  },
+  {
+    "role": "Engineer – Tech Ops (Virtualization & Infrastructure Operations)",
+    "company": "Anunta Technology Management Services Limited",
+    "location": "Mumbai, Maharashtra",
+    "start": "2025-11",
+    "end": "2026-06",
+    "points": [
+      "Administered enterprise VMware ESXi/vCenter and Citrix XenServer environments, handling VM provisioning, configuration, snapshots, High Availability (HA) and capacity planning.",
+      "Planned and executed OS and application patch cycles across Linux and Windows servers, with rollback validation and compliance tracking to keep systems secure and up to date.",
+      "Led proactive infrastructure monitoring, troubleshooting and root-cause analysis across 500+ virtual machines, reducing repeat incidents and improving performance and availability."
+    ]
+  },
+  {
+    "role": "Programmer (Linux System Administration & Full-Stack Development)",
+    "company": "Aligarh Muslim University",
+    "location": "Aligarh, Uttar Pradesh",
+    "start": "2021-05",
+    "end": "2025-11",
+    "points": [
+      "Deployed RHEL/Ubuntu servers from scratch, configuring Apache/Nginx web servers, firewalls and SSL/TLS certificates (including renewals) to deliver secure and reliable departmental and public web services.",
+      "Administered VMware ESXi and vCenter environments, handling VM provisioning, resource allocation and snapshots to keep university services reliable.",
+      "Installed and administered MySQL, PostgreSQL and MongoDB databases, implementing MySQL master-slave replication and tested backup and recovery procedures to ensure data redundancy and availability.",
+      "Configured and managed FTP, NTP and NAS services for centralized file storage, time synchronization and secure data transfer across Linux server environments.",
+      "Maintained and enhanced the AMU website, Career Portal and intranet portals, resolving bugs and performance issues to improve system stability and application responsiveness.",
+      "Customized the Samarth ERP system to meet institutional requirements, and managed the Wi-Fi and email registration portals for students.",
+      "Administered Google Workspace for the university, managing the creation, configuration and lifecycle of email accounts for students, faculty and staff."
+    ]
+  },
+  {
+    "role": "IT Technical Assistant",
+    "company": "Sai Enterprises (Contractor for Reliance Jio Infocomm Limited)",
+    "location": "Aligarh, India",
+    "start": "2017-08",
+    "end": "2019-06",
+    "points": [
+      "Provided Tier 1/2 technical support for 170+ users, installing, configuring and maintaining Windows systems, and troubleshooting hardware, software and network issues to minimize downtime.",
+      "Deployed and supported OpenProject Community Edition on CentOS 7 with Apache, database services and firewall configuration, enabling organisation-wide project tracking."
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "name": "Aaftab Ahmad Khan",
+  "initials": "AK",
+  "jobTitle": "Systems Engineer",
+  "roles": ["Systems Engineer", "Linux System Administrator", "Full-Stack Software Engineer"],
+  "headline": "I keep networks, Linux servers and VMware environments secure and running, and build the web applications that run on them.",
+  "location": "Umluj, Tabuk Province, Saudi Arabia",
+  "timezone": "Asia/Riyadh",
+  "email": "aaftab231@gmail.com",
+  "cvFile": "cv/Aaftab-Ahmad-Khan-CV.pdf",
+  "contactForm": "",
+  "siteUrl": "https://aaftabk-gt.github.io/",
+  "seo": {
+    "description": "Aaftab Ahmad Khan: systems engineer, Linux system administrator and full-stack software engineer with 7+ years across Saudi Arabia and India. Linux, VMware, HPE and FortiGate networking, Angular, Laravel and Python.",
+    "image": "images/og-image.webp"
+  },
+  "impact": [
+    { "value": "500+", "label": "virtual machines monitored", "context": "Anunta · VMware & Citrix" },
+    { "value": "45,000+", "label": "users on a portal I led", "context": "Aligarh Muslim University" },
+    { "value": "170+", "label": "users supported", "context": "Sai Enterprises · Reliance Jio" }
+  ],
+  "photo": {
+    "src": "images/profile-960.webp",
+    "srcSmall": "images/profile-480.webp",
+    "square": "images/profile-square.jpg",
+    "alt": "Aaftab Ahmad Khan at his workstation"
+  },
+  "social": [
+    { "network": "linkedin", "label": "LinkedIn", "href": "https://www.linkedin.com/in/aaftabk-gt" },
+    { "network": "github", "label": "GitHub", "href": "https://github.com/aaftabk-gt" },
+    { "network": "email", "label": "Email", "href": "mailto:aaftab231@gmail.com" }
+  ]
+}
