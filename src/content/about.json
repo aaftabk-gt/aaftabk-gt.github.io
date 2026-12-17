@@ -1,5 +1,5 @@
 {
-  "summary": "Systems engineer with 7+ years of experience across Saudi Arabia and India, covering Linux and Windows administration, VMware virtualization, HPE and FortiGate networking, and system hardening, backed by full-stack development with Angular, Laravel and Python.",
+  "summary": "Systems engineer with 7+ years of experience across Saudi Arabia and India, covering Linux and Windows administration, VMware virtualization, HPE switching (VLANs) and FortiGate firewalls (NAT, VPN), and system hardening backed by CEH-syllabus training and a home lab, plus full-stack development with Angular, Laravel and Python.",
   "paragraphs": [
     "I'm a systems engineer with 7+ years of experience across Saudi Arabia and India. I currently work as an IT Engineer at FMCO in Umluj, looking after HPE switches, FortiGate firewalls and Windows systems while implementing the facility's CAFM system.",
     "Before that I ran enterprise VMware environments of 500+ virtual machines at Anunta, and spent more than four years at Aligarh Muslim University administering Linux servers, databases and Google Workspace while building the university's web applications. Security runs through all of it: system hardening, patch compliance and access control."
@@ -14,7 +14,7 @@
     {
       "icon": "shield",
       "title": "Networking & security",
-      "text": "Configuring HPE switches and FortiGate firewalls, VLANs and VPNs, and hardening servers with key-based SSH, firewalld, SELinux and patch compliance.",
+      "text": "Configuring HPE switches (VLANs, trunk and access ports) and FortiGate firewalls (NAT, site-to-site and remote-access VPN), and hardening servers with key-based SSH, firewalld, SELinux and patch compliance.",
       "tools": ["FortiGate", "HPE", "VLANs", "VPN"]
     },
     {

@@ -43,10 +43,10 @@
   {
     "title": "Internal Web Applications",
     "category": "FMCO",
-    "summary": "Built and self-hosted internal tools for staff.",
+    "summary": "Built and self-hosted a Digital Handbook and a Feedback/Survey platform for staff.",
     "highlights": [
-      "Digital Handbook: one searchable place for procedures and company information",
-      "Feedback/Survey platform that collects staff and user feedback to support service improvement"
+      "Digital Handbook: one searchable source for procedures",
+      "Feedback/Survey platform: a channel for service feedback"
     ],
     "tags": ["Web portal", "Self-hosted"],
     "links": []

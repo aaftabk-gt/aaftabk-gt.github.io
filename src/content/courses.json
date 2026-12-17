@@ -1,8 +1,8 @@
 [
   { "title": "Ethical Hacking (CEH syllabus)", "provider": "Udemy" },
   { "title": "AWS Security Specialty (Exam Prep)", "provider": "Udemy" },
-  { "title": "CCNA Training" },
-  { "title": "Linux Administration" },
-  { "title": "MySQL Database Administration" },
-  { "title": "VMware vSphere ESXi & vCenter Administration" }
+  { "title": "CCNA, CCNP Training" },
+  { "title": "Linux Administration Training" },
+  { "title": "MySQL/Postgres Database Administration Training" },
+  { "title": "VMware vSphere ESXi & vCenter Administration Training" }
 ]
