@@ -42,7 +42,3 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
-
-# Local project notes (kept on this PC only)
-/CLAUDE.md
-/PROJECT_HISTORY.md
