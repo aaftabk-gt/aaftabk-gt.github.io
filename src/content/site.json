@@ -15,8 +15,16 @@
     "image": "images/og-image.webp"
   },
   "impact": [
-    { "value": "500+", "label": "virtual machines monitored", "context": "Anunta · VMware & Citrix" },
-    { "value": "45,000+", "label": "users on a portal I led", "context": "Aligarh Muslim University" },
+    {
+      "value": "500+",
+      "label": "virtual machines monitored",
+      "context": "Anunta · VMware & Citrix"
+    },
+    {
+      "value": "45,000+",
+      "label": "users on a portal I led",
+      "context": "Aligarh Muslim University"
+    },
     { "value": "170+", "label": "users supported", "context": "Sai Enterprises · Reliance Jio" }
   ],
   "photo": {
@@ -26,7 +34,11 @@
     "alt": "Aaftab Ahmad Khan at his workstation"
   },
   "social": [
-    { "network": "linkedin", "label": "LinkedIn", "href": "https://www.linkedin.com/in/aaftabk-gt" },
+    {
+      "network": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/aaftabk-gt"
+    },
     { "network": "github", "label": "GitHub", "href": "https://github.com/aaftabk-gt" },
     { "network": "email", "label": "Email", "href": "mailto:aaftab231@gmail.com" }
   ]

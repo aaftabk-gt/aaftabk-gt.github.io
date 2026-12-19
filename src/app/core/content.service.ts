@@ -17,7 +17,8 @@ import {
 } from './models';
 import { monthsBetween } from './dates';
 
-function slugify(text: string): string {
+/** URL segment for a title: lower case, & → and, other symbols → hyphens. */
+export function slugify(text: string): string {
   return text
     .toLowerCase()
     .replace(/&/g, 'and')

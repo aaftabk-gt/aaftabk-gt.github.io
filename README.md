@@ -19,12 +19,32 @@ else needs to change. The build fails if a file doesn't match the types in
 | `courses.json` | Training and courses |
 | `projects.json` | Projects. Each gets a page at `/projects/<slug>` (slug defaults to the title). `category` drives the organisation filter and links the project to the matching job; `"featured": true` makes a case-study card; `metric`, `ongoing` and `details` (extra paragraphs for the project page) are optional. |
 
+## Content editor (/admin)
+
+<https://aaftabk-gt.github.io/admin> edits the same JSON files in the browser and saves them to
+GitHub as one commit, which republishes the site in about 3 minutes. It isn't linked from the
+site and is hidden from search engines.
+
+- **Sign in** with a fine-grained GitHub token: *Only select repositories* →
+  `aaftabk-gt.github.io`, permission **Contents: Read and write** (plus **Actions: Read-only**
+  to see when the site is live). The token stays in that browser; revoke it on GitHub if the
+  device is lost.
+- Every field is checked before saving (required fields, `YYYY-MM` dates, links, unique project
+  pages). If a file changed on GitHub after the editor loaded it, saving is refused rather
+  than overwriting it.
+- It can't rebuild the **CV PDF**. Sections that also appear in the CV say so; keep
+  `cv/resume.tex` in step and run `npm run cv`.
+- Edits are commits on GitHub: run `git pull` before changing files on your PC.
+- Fields are described in [`src/app/admin/schema.ts`](src/app/admin/schema.ts). When you add a
+  field to `models.ts`, add it there too.
+
 ## Pages
 
 - `/`: the portfolio. "Discuss a similar project" on a project page links to
   `/?about=<title>#contact`, which prefills the contact form's message.
 - `/projects/<slug>`: one case-study page per project
 - `/resume`: the CV as a web page, generated from the same JSON
+- `/admin`: the content editor (browser-only, not indexed)
 
 ## Contact form
 
@@ -89,5 +109,6 @@ robots.txt. If you move the site to a project repository (served under `/<repo>/
 - `src/app/shared`: section, icon, monogram, social links, reveal-on-scroll
 - `src/app/layout`: header, footer, scroll progress, and a Ctrl/⌘ K command palette
 - `src/app/features`: one component per page section
+- `src/app/admin`: the content editor (lazy-loaded; schema-driven forms, GitHub API)
 - No UI library: design tokens and themes are CSS custom properties in `src/styles.scss`
 - Fonts: Inter and JetBrains Mono (variable, self-hosted via Fontsource)
